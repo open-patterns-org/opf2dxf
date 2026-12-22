@@ -1,0 +1,61 @@
+{
+  "name": "@open-patterns/opf2dxf",
+  "version": "0.5.0",
+  "description": "Convert Open Pattern Format (OPF) garment patterns to ASTM D6673 / AAMA-292 DXF for pattern CAD systems",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "opf2dxf": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "opf",
+    "open-pattern-format",
+    "dxf",
+    "astm",
+    "aama",
+    "sewing-pattern",
+    "garment",
+    "pattern-making"
+  ],
+  "author": "Kristian Sons",
+  "license": "Apache-2.0",
+  "homepage": "https://open-patterns.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-patterns-org/opf2dxf.git"
+  },
+  "bugs": "https://github.com/open-patterns-org/opf2dxf/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@open-patterns/opf": "^0.5.0"
+  },
+  "devDependencies": {
+    "@open-patterns/dxf2opf": "^0.5.1",
+    "@types/node": "^25.9.13",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
