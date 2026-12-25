@@ -110,8 +110,11 @@ export function resolved(s: SizeSnapshot, decimals: number, textHeight: number, 
       rotation: n(a.rotation ?? 0),
       source: a.source,
     })),
+    // The order of the keys depends on the order in the DXF file
     qualityValidation: Object.fromEntries(
-      Object.entries(s.qualityValidation ?? {}).map(([k, v]) => [k, contours(v as Contour[])]),
+      Object.entries(s.qualityValidation ?? {})
+        .map(([k, v]) => [k, contours(v as Contour[])] as const)
+        .sort(([a], [b]) => (a < b ? -1 : 1)),
     ),
   };
 }
