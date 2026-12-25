@@ -104,4 +104,4 @@ DXF_CORPUS=/path/to/patterns npm test
 
 [Apache 2.0](LICENSE). Copyright PixaScale GmbH.
 
-opf2dxf is part of [Open Patterns](https://open-patterns.org/), with the [specification](https://github.com/open-patterns-org/open-pattern-format), [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf), [opf-cli](https://github.com/open-patterns-org/opf-cli), [dxf2opf](https://github.com/open-patterns-org/dxf2opf) and [opf2svg](https://github.com/open-patterns-org/opf2svg).
+opf2dxf is part of [Open Patterns](https://open-patterns.org/), with the [specification](https://github.com/open-patterns-org/open-pattern-format), [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf), [opf-cli](https://github.com/open-patterns-org/opf-cli), [dxf2opf](https://github.com/open-patterns-org/dxf2opf), [opf2svg](https://github.com/open-patterns-org/opf2svg) and [opf-react](https://github.com/open-patterns-org/opf-react).
